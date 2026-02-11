@@ -1,0 +1,26 @@
+//Recursively add till n
+import java.util.Scanner;
+class Add{
+
+   public int RecursiveAdd(int n){
+       
+       if(n==0){
+           return 0;
+       }
+       
+      int sum=n+RecursiveAdd(n-1);
+      return sum;
+   }    
+}
+
+public class Main
+{
+	public static void main(String[] args) {
+		Add obj = new Add();
+		Scanner sc = new Scanner(System.in);
+		 System.out.println("Enter any number");
+		int number = sc.nextInt();
+	     int x=	obj.RecursiveAdd(number);
+	     System.out.println(x);
+	}
+}
